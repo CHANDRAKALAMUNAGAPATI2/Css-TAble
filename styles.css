@@ -1,0 +1,49 @@
+body{
+    background-color: rgba(219, 137, 180, 0.166);
+}
+
+
+h1{
+    color:brown;
+    text-align: center;
+    background-color: lightpink;
+    border: 3px ridge navy;
+    padding:10px;
+}
+table{
+    width: 70%;
+    margin: auto;
+    height: 350px;
+    text-align: center;
+    border-collapse: collapse;
+    
+}
+caption{
+    color:rgb(202, 18, 73);
+    font-size: 25px;
+    
+}
+#caption{
+    background-color:rgba(255, 0, 0, 0.097);
+    font-size: 30px;
+}
+table,th,td{
+    border:2px ridge rgb(105, 26, 26);
+    padding: 20px;
+
+}
+
+thead{
+    background-color: rgba(52, 108, 0, 0.406);
+    color:maroon;
+    font-size: 25px;
+    padding: 10px;
+    
+    
+}
+tbody{
+    background-color:rgba(161, 98, 105, 0.428);
+    padding: 15px;
+    color:rgb(25, 5, 79);
+    font-size: 20px;
+}
